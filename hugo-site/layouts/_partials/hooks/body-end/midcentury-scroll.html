@@ -2,10 +2,14 @@
 (function () {
   var secs = [].slice.call(document.querySelectorAll('.mc-sec'));
   if (!secs.length || !('IntersectionObserver' in window)) return;
-  document.documentElement.classList.add('mc-js');
   var links = [].slice.call(document.querySelectorAll('.page-header a[href*="#"]'));
   var current = null;
-  var ind = null, box = null;
+
+  // phone menu: close it after a menu item is tapped, so it does not cover the section
+  var toggle = document.getElementById('nav-toggle');
+  links.forEach(function (a) { a.addEventListener('click', function () { if (toggle) toggle.checked = false; }); });
+
+  var ind = null, box = null, bar = null;
 
   // line that glides from one menu item to the next
   (function () {
@@ -17,6 +21,7 @@
     ind = document.createElement('span');
     ind.className = 'mc-ind';
     box.appendChild(ind);
+    bar = links[0].closest('.navbar') || box;   // the line sits on the header rule
   })();
 
   function moveInd() {
@@ -26,7 +31,7 @@
     var b = box.getBoundingClientRect(), r = act.getBoundingClientRect();
     ind.style.left = (r.left - b.left) + 'px';
     ind.style.width = r.width + 'px';
-    ind.style.top = (r.bottom - b.top + 4) + 'px';
+    ind.style.top = (bar.getBoundingClientRect().bottom - b.top - 1) + 'px';
     ind.style.opacity = '1';
   }
   window.addEventListener('resize', moveInd);

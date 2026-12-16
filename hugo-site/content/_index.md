@@ -9,9 +9,17 @@ labels:
 hero:
   name: Miriam Runde
   initials: MR
-  role: PhD researcher in Political Science
-  affiliation: Universität Heidelberg
+  lines:
+    - PhD researcher in Political Science
+    - Institute of Political Science
+    - Universität Heidelberg
   intro: My research covers how climate change shapes political participation in Europe, party competition and cleavage formation, using computational social science methods.
+  email: miriam.runde@ipw.uni-heidelberg.de
+  profiles:
+    - label: GitHub
+      url: https://github.com/MiriamRunde
+    - label: LinkedIn
+      url: https://www.linkedin.com/in/miriamrunde/
 
 research:
   - when: since 09/2026

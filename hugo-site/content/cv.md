@@ -4,10 +4,10 @@ type: mc
 build:
   render: never
 
-# Long CV as PDF: add the file to static/uploads/ and uncomment
-# cv_download:
-#   label: Download long CV (PDF)
-#   url: uploads/CV_Miriam_Runde.pdf
+# Extended CV as PDF: to update it, replace the file in static/uploads/ (same name)
+cv_download:
+  label: Extended CV (PDF)
+  url: uploads/CV_Miriam_Runde.pdf
 
 cv_groups:
   - heading: Academic and professional experience

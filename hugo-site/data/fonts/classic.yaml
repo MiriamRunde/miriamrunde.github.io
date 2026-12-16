@@ -6,10 +6,10 @@ hugoblox:
     vendor: "custom"
     version: "1.0.0"
     license: "MIT"
-    description: "Instrument Serif headings, Inter light body"
+    description: "Newsreader headings, Inter light body"
 
   families:
-    heading: "Instrument Serif"
+    heading: "Newsreader"
     body: "Inter"
     code: "JetBrains Mono"
 
@@ -24,5 +24,5 @@ hugoblox:
     code: 1.5
 
   tracking:
-    heading: "-0.02em"
+    heading: "-0.01em"
     body: "0"

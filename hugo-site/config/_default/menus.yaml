@@ -1,10 +1,10 @@
 # Main navigation (one-page site: anchors)
 main:
-  - name: Research
-    url: /#research
-    weight: 10
   - name: About
     url: /#about
+    weight: 10
+  - name: Research
+    url: /#research
     weight: 20
   - name: CV
     url: /#cv
